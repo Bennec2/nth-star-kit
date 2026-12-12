@@ -13,6 +13,8 @@ this kit yet.
   (`window.NTHOnline`). Baseline: the Tap TaP online.js copy, incl. the
   Nov 22 redirect-first mobile sign-in fix and the SSO custom-token
   sign-in. See `CHANGELOG.md`.
+- `src/online-1.2.0.js` — online SDK v1.2.0 (lobby/queue/invites/reconnect/username gate; Regicide pilot, rules publish pending)
+- `src/card-1.1.0.js` — mode card v1.1.0 (lobby-expanded, accepted Dec 12 design)
 - `src/card-1.0.0.js` — the canonical global game mode card v1.0.0
   (`window.NTHCard`). Baseline: the Tap TaP PR #3 card (all three modes
   live), with the frozen disabled markup from Simp Math and the

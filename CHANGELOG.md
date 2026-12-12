@@ -1,5 +1,27 @@
 # CHANGELOG — NTH STAR Online SDK (nth-star-kit)
 
+## online-1.2.0 + card-1.1.0 — 2026-12-12 (Regicide online pilot)
+
+SDK 1.2.0 (copy-forward of 1.1.0; 1.1.0 unchanged): username gate
+(canonical profiles/usernames, mandatory before online, no Google or
+Player-XXXX fallback), per-game lobby presence with visibility toggle,
+public matchmaking queue with 60s fallback signal, invites (60s expiry,
+decline + same-pair cooldown), reconnect 60/90/120/no-limit (default 90,
+host-set, logic only — no lobby/joiner UI), disconnect claim transition,
+one-game lock (heartbeat 120s), generic quota message. Registry adds
+regicide; generated allowlist ['regicide','tap-tap','tic-tac-triumph'].
+Tests: online-1.2.0 27/27, online-core 16/16.
+
+Card 1.1.0 (copy-forward of 1.0.0; 1.0.0 unchanged): accepted chunky
+cream/navy design, lobby expanded under Online, icons per mode, Solo no
+subtext, actual sticker logo artwork byte-identical, signed-in username
+chip, wait + W-L rows, visibility toggle, invite countdown, joiner and
+decline screens (no reconnect/settings rows or warning). Tests:
+card-1.1.0 40/40, card-core 32/32.
+
+NOT live in any game yet: Firestore rules (Stage A+B) must publish
+before Regicide deploys; two-device proof owed.
+
 ## card-1.0.0 — 2026-12-01 (shared global mode card, Phase 1)
 
 The shared game mode card: one module every game loads instead of
